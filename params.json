@@ -1,0 +1,51 @@
+{
+  "workers": 20000,
+  "horizon_years": 30,
+  "follow_years": 10,
+  "median_monthly_wage": 5000,
+  "wage_sigma": 0.45,
+  "exposure_alpha": 2.0,
+  "exposure_beta": 3.0,
+  "displacement_scale": 0.5,
+  "midpoint_as_share_of_wave": 0.75,
+  "speeds": {
+    "fast (4 years)": 4,
+    "slow (20 years)": 20
+  },
+  "monthly_reemployment_prob": 0.1,
+  "wage_loss_on_reemployment": 0.25,
+  "wage_recovery_per_year": 0.01,
+  "annual_discount_rate": 0.03,
+  "policies": {
+    "no new policy": {},
+    "direct transfer": {
+      "monthly_transfer": 2000,
+      "max_months": 12,
+      "search_slowdown": 0.1
+    },
+    "wage insurance": {
+      "wage_insurance_share": 0.5,
+      "insurance_months": 24,
+      "monthly_cap": 1000,
+      "search_speedup": 0.15
+    },
+    "retraining": {
+      "retraining_cost": 12000,
+      "take_up": 0.6,
+      "training_months": 6,
+      "reemployment_prob_after": 0.14,
+      "wage_loss_after": 0.12
+    }
+  },
+  "notes": {
+    "exposure": "Share of a worker's tasks open to automation, drawn from a beta distribution with mean 0.4. Assumption.",
+    "displacement_scale": "A fully exposed worker has this chance of being displaced over the whole adoption wave. Assumption.",
+    "wage_loss_on_reemployment": "0.25 follows the long run earnings losses for displaced workers in Jacobson, LaLonde and Sullivan (1993). Other studies find smaller and larger values.",
+    "monthly_reemployment_prob": "0.10 gives an average spell of ten months. Assumption.",
+    "retraining": "The gain from retraining (wage loss falls from 0.25 to 0.12) is an optimistic assumption. Evaluations of real programmes are mixed.",
+    "search_slowdown": "Transfers are assumed to lower the job finding rate by 10 percent. Assumption.",
+    "midpoint_as_share_of_wave": "Both waves start from the same low level of adoption. The fast wave passes 50 percent in year 3 and the slow wave in year 15.",
+    "follow_years": "Each displaced worker is followed for ten years after the job loss, so both speeds are measured over the same window.",
+    "search_speedup": "Wage insurance is assumed to raise the job finding rate by 15 percent because taking a lower paid job costs the worker less. Assumption."
+  }
+}
